@@ -121,6 +121,9 @@ export default [
 ];
 ```
 
+Tests that send or assert a forwarded header (`X-Forwarded-For`, `X-Real-IP`) trip the same
+rule, so list their folder too: `files: ["src/lib/client-ip.ts", "tests/**"]`.
+
 **Ignored by default:** `node_modules`, `dist`, `coverage` and `.claude/worktrees/` (Claude
 Code session worktrees are full copies of the repo; linting them ran `eslint .` out of
 memory). Each repo also lists `/.claude/worktrees/` in its `.gitignore`, which Prettier
